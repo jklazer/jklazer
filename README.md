@@ -55,15 +55,6 @@ I design and build **production systems** — from intelligent Telegram bots to 
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jklazer&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jklazer&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
----
-
 <p align="center">
   <a href="https://t.me/jklazer">
     <img src="https://img.shields.io/badge/Telegram-@jklazer-26A5E4?style=flat-square&logo=telegram&logoColor=white"/>
