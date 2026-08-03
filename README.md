@@ -30,22 +30,22 @@ I design and build **production systems** — from intelligent Telegram bots to 
 | **[MAXROOMS Sales Bot](https://github.com/jklazer/maxrooms-sales-bot)** | AI sales assistant for a hotel chain. Handles availability checks, pricing, and room reservations via Telegram & WhatsApp. Integrates with FrontDesk24 PMS. | `NestJS` `Prisma` `OpenAI` `RAG` |
 | **[Mauritius Booking Bot](https://github.com/jklazer/mauritius-booking-bot)** | Microservice-based Telegram bot for booking villas, cars, and fishing trips in Mauritius. AI-powered recommendations with vector search. | `Python` `aiogram` `FastAPI` `Qdrant` `RAG` |
 | **[MaxCapital Bot](https://github.com/jklazer/maxcapital-bot)** | AI consulting bot for an investment company. GPT-4 + RAG pipeline with CRM integration, lead generation, and document management. | `Python` `OpenAI` `pgvector` `Bitrix24` |
-| **[INTERTRANZACT](https://jklazer.github.io/intertranzact-lk/)** | Web-based dashboard for transaction monitoring with a Telegram bot backend for admin notifications. | `HTML/CSS/JS` `Python` `SQLite` |
+| **INTERTRANZACT** | Web-based dashboard for transaction monitoring with a Telegram bot backend for admin notifications. | `HTML/CSS/JS` `Python` `SQLite` |
 
 ---
 
 ### 🏗 Architecture Patterns I Use
 
 ```
-┌─────────────┐     ┌──────────────┐     ┌─────────────┐
+┌──────────────┐     ┌──────────────┐     ┌──────────────┐
 │  Telegram /  │────▶│   Backend    │────▶│  AI Service  │
-│  WhatsApp    │     │  NestJS/Fast │     │  RAG + LLM   │
-└─────────────┘     └──────┬───────┘     └──────┬───────┘
-                           │                     │
-                    ┌──────▼───────┐     ┌──────▼───────┐
-                    │  PostgreSQL  │     │ Vector Store  │
-                    │  + Prisma    │     │ Qdrant/pgvec  │
-                    └──────────────┘     └──────────────┘
+│  WhatsApp    │     │ NestJS/Fast  │     │  RAG + LLM   │
+└──────────────┘     └──────┬───────┘     └──────┬───────┘
+                            │                    │
+                     ┌──────▼───────┐     ┌──────▼───────┐
+                     │  PostgreSQL  │     │ Vector Store │
+                     │  + Prisma    │     │ Qdrant/pgvec │
+                     └──────────────┘     └──────────────┘
 ```
 
 - **Microservices** with Docker Compose
